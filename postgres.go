@@ -141,8 +141,7 @@ func (pc *PostgresContainer) CreateDatabase(ctx context.Context, dbName string) 
 	defer db.Close()
 	_, err = db.Exec(ctx, `
 		CREATE EXTENSION IF NOT EXISTS btree_gist
-			SCHEMA public
-			VERSION "1.5";
+			SCHEMA public;
 	`)
 	if err != nil {
 		return nil, errors.Wrapf(err, "failed to create extension btree_gist in database=%q", dbName)
