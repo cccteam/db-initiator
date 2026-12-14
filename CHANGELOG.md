@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.6](https://github.com/cccteam/db-initiator/compare/v0.4.5...v0.4.6) (2026-12-14)
+
+
+### Code Upgrade
+
+* go =&gt; 1.27.5 ([#220](https://github.com/cccteam/db-initiator/issues/220)) ([7f9dcda](https://github.com/cccteam/db-initiator/commit/7f9dcda987533e727c9cbed675627e3e92afdbb8))
+
 ## [0.4.5](https://github.com/cccteam/db-initiator/compare/v0.4.4...v0.4.5) (2026-11-13)
 
 
